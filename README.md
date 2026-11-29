@@ -31,9 +31,11 @@ python prompt-cache-toolkit/examples/savings_demo.py
 ---
 
 ## Want the Full Production Kit? ($15 Gumroad Pro Kit)
-Upgrade to **[$0-Cloud Local Pre-Commit AI Code Reviewer + Prompt Cache Cost-Saver (v1.0.1)](https://carsonite77.gumroad.com/l/prompt-cache-kit)** on Gumroad ($15) to get:
+Upgrade to **[$0-Cloud Local Pre-Commit AI Code Reviewer + Prompt Cache Cost-Saver (v1.0.2)](https://carsonite77.gumroad.com/l/prompt-cache-kit)** on Gumroad ($15) to get:
 - **`git_pre_commit_critic.py`**: Drop-in local Git pre-commit diff reviewer (`--warn-only` / `--strict`) powered by local Ollama at **$0 cloud token cost**.
 - **`savings_tracker.py` (`CacheSavingsMiddleware`)**: Live `$ Saved` stdout counter + SQLite WAL ledger across Anthropic, OpenAI, and Gemini (`[prompt-cache] HIT | Saved $0.0135 this call ($1.42 session total)`).
 - **`prompt-cache-toolkit`**: Full Anthropic (`cache_control`), OpenAI, and Gemini (`CachedContent`) exporters + `CAGEngine` + `SQLiteResponseCache` (WAL mode + TTL).
 - **`local-ollama-oracles`**: `oracle_cli.py` (`critic`, `coder`, `thinker`) with `--json`, `--num-ctx`, `--num-thread`, and automatic `/api/tags` model fallback.
 - Reproducible benchmark suite + installers (`install.ps1` / `install.sh`).
+
+Need browser-to-LLM Markdown clipping with local secret redaction too? Grab both tools in the **[Local AI Dev Bundle ($19, save $3)](https://carsonite77.gumroad.com/l/local-ai-dev-bundle)**.
